@@ -1,0 +1,7 @@
+$ dotnet build
+Restore complete (0.4s)
+  Bank net10.0 failed with 2 error(s) (0.1s)
+    Program.cs(17,9): error CS0122: 'Account.balance' is inaccessible due to its protection level
+    Program.cs(26,13): error CS0122: 'Account.balance' is inaccessible due to its protection level
+
+Build failed with 2 error(s) in 0.9s
