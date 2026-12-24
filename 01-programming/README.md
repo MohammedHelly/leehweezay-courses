@@ -20,4 +20,5 @@ Prerequisite: basic Python (variables, conditions, loops).
 | [L04](L04-limits-of-modular/) | The Limits of Modular Programming | تلات مشاكل: البيانات، والعالم الحقيقي، والـ data types الجديدة |
 | [L05](L05-oop-approach/) | The Object-Oriented Approach | البيانات والـ functions بتاعتها في مكان واحد |
 | [L06](L06-oop-relationships/) | Relationships Between Classes and Polymorphism | «نوع من» ولا «عنده»؟ والـ polymorphism والـ abstraction والـ interface |
-| L07 | OOP in Python | نكتب الفرع والعربيات والموتور بـ Python |
+| [L07 · Part 1](L07a-oop-python/) | OOP in Python: the Data Inside the Class | مين يقدر يغيّر الداتا اللي جوّه الـ class؟ وإزاي نحميها؟ |
+| L07 · Part 2 | OOP in Python: Relationships in Code | الكاشير والطلب والفرع، والعلاقات بالكود |
